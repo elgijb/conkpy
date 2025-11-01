@@ -1,0 +1,39 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кеши Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Кеши Jupyter и SymPy
+.ipynb_checkpoints/
+.sympy_cache/
+
+# Кеш Matplotlib (создаётся при первом запуске)
+~/.cache/matplotlib/
+.matplotlib/
+
+# Файлы ОС и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Файлы окружений
+.env
+*.env
+
+# Логи
+*.log
+
+# Файлы установки
+build/
+dist/
+*.egg-info/
+
+# Кэш pip
+pip-wheel-metadata/
